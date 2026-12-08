@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Raw dataset — track steam.csv (CC BY 4.0); ignore the large auxiliary CSVs + zip.
+data/raw/*
+!data/raw/steam.csv
+
+# Generated split/CV index files (reproducible via seed 42) are tracked.
+data/processed/*
+!data/processed/split_indices.json
+!data/processed/cv_folds.json
+
+# Internal / development artifacts (kept locally, excluded from the submission).
+PHASE*_REPORT.md
+FINAL_SUBMISSION_REPORT.md
+PROGRESS.md
+project_requirements.txt
+project_proposal.txt
+presentation/
+video/
+scripts/build_notebook*.py
+scripts/verify_phase2.py

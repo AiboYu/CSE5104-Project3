@@ -1,0 +1,15 @@
+group,subgroup,n_test,catboost_mae,catboost_rmse
+developer_rarity,common,742,0.6907,0.9183
+developer_rarity,rare,4673,0.9756,1.2724
+publisher_rarity,common,1553,0.766,1.0161
+publisher_rarity,rare,3862,1.0052,1.306
+popularity,high,291,1.9058,2.3726
+popularity,low,1383,0.9028,1.1304
+popularity,mid,3741,0.8737,1.131
+age,mid,2717,0.9409,1.2445
+age,new,1352,0.898,1.1741
+age,old,1346,0.9667,1.2547
+price,free,533,0.9998,1.3213
+price,paid,4882,0.9297,1.2195
+developer_missing,known,5415,0.9366,1.2299
+publisher_missing,known,5415,0.9366,1.2299

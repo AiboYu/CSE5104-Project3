@@ -1,0 +1,11 @@
+{
+  "catboost_rmse": 1.2283059441469533,
+  "strongest_baseline": "knn",
+  "strongest_baseline_rmse": 1.4170837749281717,
+  "pct_vs_baseline": {
+    "linear": 15.277,
+    "knn": 13.322,
+    "tree": 14.8
+  },
+  "pct_vs_strongest": 13.322
+}

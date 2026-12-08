@@ -1,0 +1,27 @@
+{
+  "linear": {
+    "solver": "least squares (OLS)"
+  },
+  "knn": {
+    "n_neighbors": 15,
+    "weights": "distance",
+    "metric": "manhattan",
+    "n_jobs": 1
+  },
+  "tree": {
+    "max_depth": 10,
+    "min_samples_split": 50,
+    "min_samples_leaf": 5,
+    "random_state": 42
+  },
+  "catboost": {
+    "depth": 8,
+    "iterations": 600,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 3.0,
+    "boosting_type": "Plain",
+    "random_seed": 42,
+    "thread_count": 1,
+    "loss_function": "RMSE"
+  }
+}

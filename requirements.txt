@@ -1,0 +1,12 @@
+# CSE5104 Project 3 — Steam Game Popularity (CatBoost vs. course baselines)
+# Python 3.13 (venv). Install with:  pip install -r requirements.txt
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+kaggle==2.2.5
+pytest==9.2.0
